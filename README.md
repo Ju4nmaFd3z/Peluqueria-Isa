@@ -124,7 +124,7 @@ Esto pasa porque el navegador guarda una copia antigua. Solución fácil:
 Si el problema persiste tras desplegar cambios en Vercel:
 
 1. Abre `index.html` con el Bloc de notas.
-2. Busca `?v=20260609` (al final de las líneas de scripts y estilos).
+2. Busca `?v=20260610` (al final de las líneas de scripts y estilos).
 3. Cambia la fecha por la de hoy, por ejemplo `?v=20260701`.
 4. Guarda y vuelve a desplegar la web en Vercel.
 
