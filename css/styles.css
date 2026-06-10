@@ -92,8 +92,8 @@ h1, h2, h3, h4 {
 
 .mono {
   font-family: var(--font-mono);
-  font-size: 0.65rem;
-  letter-spacing: 0.18em;
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
   text-transform: uppercase;
 }
 
@@ -279,8 +279,8 @@ h1, h2, h3, h4 {
 
 .nav-link {
   font-family: var(--font-mono);
-  font-size: 0.62rem;
-  letter-spacing: 0.18em;
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   color: rgba(250,246,240,0.75);
   transition: color 0.2s;
@@ -292,7 +292,7 @@ h1, h2, h3, h4 {
 
 .nav-cta {
   font-family: var(--font-body);
-  font-size: 0.8rem;
+  font-size: 0.9rem;
   font-weight: 700;
   padding: 0.55em 1.2em;
   background: var(--pink);
@@ -384,8 +384,8 @@ h1, h2, h3, h4 {
   writing-mode: vertical-rl;
   text-orientation: mixed;
   font-family: var(--font-mono);
-  font-size: 0.52rem;
-  letter-spacing: 0.22em;
+  font-size: 0.62rem;
+  letter-spacing: 0.18em;
   color: var(--pink);
   opacity: 0.65;
   white-space: nowrap;
@@ -438,8 +438,8 @@ h1, h2, h3, h4 {
 
 .hero-kicker {
   font-family: var(--font-mono);
-  font-size: 0.65rem;
-  letter-spacing: 0.22em;
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--pink);
   margin-bottom: 1.75rem;
@@ -498,8 +498,8 @@ h1, h2, h3, h4 {
 
 .marquee-track span {
   font-family: var(--font-mono);
-  font-size: 0.68rem;
-  letter-spacing: 0.18em;
+  font-size: 0.78rem;
+  letter-spacing: 0.15em;
   color: var(--pink-dark);
   padding: 0 2.5rem;
 }
@@ -602,8 +602,8 @@ h1, h2, h3, h4 {
   background: var(--cream-mid);
   color: var(--brown-light);
   font-family: var(--font-mono);
-  font-size: 0.52rem;
-  letter-spacing: 0.2em;
+  font-size: 0.65rem;
+  letter-spacing: 0.16em;
   padding: 0.3em 0.8em;
   z-index: 10;
   box-shadow: 0 2px 6px rgba(0,0,0,0.12);
@@ -636,8 +636,8 @@ h1, h2, h3, h4 {
 
 .salon-aside-label {
   font-family: var(--font-mono);
-  font-size: 0.58rem;
-  letter-spacing: 0.2em;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
   color: var(--terracotta);
   border-left: 2px solid var(--terracotta);
   padding-left: 0.75rem;
@@ -677,15 +677,15 @@ h1, h2, h3, h4 {
 
 .salon-def dt {
   font-family: var(--font-mono);
-  font-size: 0.6rem;
-  letter-spacing: 0.15em;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
   color: var(--terracotta);
   white-space: nowrap;
-  min-width: 100px;
+  min-width: 110px;
 }
 
 .salon-def dd {
-  font-size: 0.9rem;
+  font-size: 1rem;
   color: var(--brown-mid);
 }
 
@@ -723,10 +723,10 @@ h1, h2, h3, h4 {
 }
 
 .services-header h2 {
-  font-size: 0.85rem;
+  font-size: 0.9rem;
   font-family: var(--font-mono);
   font-weight: 400;
-  letter-spacing: 0.2em;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--brown-light);
 }
@@ -742,8 +742,8 @@ h1, h2, h3, h4 {
 
 .services-counter {
   font-family: var(--font-mono);
-  font-size: 0.62rem;
-  letter-spacing: 0.18em;
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
   color: var(--brown-light);
 }
 
@@ -832,7 +832,7 @@ h1, h2, h3, h4 {
 }
 
 .service-card-desc {
-  font-size: 0.95rem;
+  font-size: 1.05rem;
   line-height: 1.75;
   color: var(--brown-mid);
   max-width: 420px;
@@ -983,18 +983,18 @@ h1, h2, h3, h4 {
 
 .timeline-year {
   font-family: var(--font-mono);
-  font-size: 0.6rem;
-  letter-spacing: 0.18em;
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
   color: var(--terracotta);
   margin-top: 0.25rem;
 }
 
 .timeline-label {
   font-family: var(--font-display);
-  font-size: 0.95rem;
-  line-height: 1.35;
+  font-size: 1.05rem;
+  line-height: 1.4;
   color: var(--brown);
-  max-width: 160px;
+  max-width: 180px;
 }
 
 .timeline-close {
@@ -1108,8 +1108,8 @@ h1, h2, h3, h4 {
 
 .contact-tagline {
   font-family: var(--font-mono);
-  font-size: 0.62rem;
-  letter-spacing: 0.2em;
+  font-size: 0.75rem;
+  letter-spacing: 0.16em;
   color: var(--pink-dark);
   margin-bottom: 1rem;
 }
@@ -1165,14 +1165,14 @@ h1, h2, h3, h4 {
 
 .contact-detail-label {
   font-family: var(--font-mono);
-  font-size: 0.58rem;
-  letter-spacing: 0.2em;
+  font-size: 0.72rem;
+  letter-spacing: 0.15em;
   color: var(--terracotta);
   margin-bottom: 0.4rem;
 }
 
 .contact-detail-value {
-  font-size: 0.95rem;
+  font-size: 1rem;
   color: var(--brown);
   line-height: 1.5;
 }
@@ -1180,7 +1180,7 @@ h1, h2, h3, h4 {
 .contact-note {
   font-family: var(--font-display);
   font-style: italic;
-  font-size: 0.9rem;
+  font-size: 1rem;
   color: var(--brown-light);
   border-top: 1px solid var(--cream-dark);
   padding-top: 1rem;
@@ -1232,16 +1232,16 @@ h1, h2, h3, h4 {
 
 .footer-col-title {
   font-family: var(--font-mono);
-  font-size: 0.58rem;
-  letter-spacing: 0.22em;
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
   color: var(--pink);
   text-transform: uppercase;
   margin-bottom: 1.25rem;
 }
 
 .footer-p {
-  font-size: 0.9rem;
-  line-height: 1.7;
+  font-size: 1rem;
+  line-height: 1.75;
   color: rgba(250,246,240,0.6);
 }
 
@@ -1256,7 +1256,7 @@ h1, h2, h3, h4 {
 
 .footer-contact-link {
   display: block;
-  font-size: 0.9rem;
+  font-size: 1rem;
   color: rgba(250,246,240,0.6);
   margin-bottom: 0.5rem;
   transition: color 0.2s;
@@ -1276,8 +1276,8 @@ h1, h2, h3, h4 {
 
 .footer-legal {
   font-family: var(--font-mono);
-  font-size: 0.56rem;
-  letter-spacing: 0.15em;
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
   color: rgba(250,246,240,0.3);
 }
 
@@ -1286,8 +1286,8 @@ h1, h2, h3, h4 {
 
 .footer-credit {
   font-family: var(--font-mono);
-  font-size: 0.56rem;
-  letter-spacing: 0.15em;
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
   color: rgba(250,246,240,0.3);
 }
 .footer-credit a { color: rgba(250,246,240,0.4); transition: color 0.2s; }
