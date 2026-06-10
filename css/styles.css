@@ -1098,6 +1098,17 @@ h1, h2, h3, h4 {
   padding: var(--section-v) var(--gutter);
 }
 
+/* En fondo rosa el botón primario (también rosa) desaparece — se invierte a marrón */
+.contact-section .btn-primary {
+  background: var(--brown);
+  color: var(--cream);
+  box-shadow: 0 4px 18px rgba(44,26,26,0.25);
+}
+.contact-section .btn-primary:hover {
+  background: var(--brown-mid);
+  box-shadow: 0 8px 28px rgba(44,26,26,0.35);
+}
+
 .contact-inner {
   display: grid;
   grid-template-columns: 1fr;
@@ -1245,11 +1256,16 @@ h1, h2, h3, h4 {
   color: rgba(250,246,240,0.6);
 }
 
+.footer-map {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
 .footer-map iframe {
   width: 100%;
   height: 220px;
   border: 0;
-  border-radius: 2px;
+  display: block;
   opacity: 0.85;
   filter: grayscale(20%);
 }
