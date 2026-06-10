@@ -1094,26 +1094,16 @@ h1, h2, h3, h4 {
 /* ── 14. Sección 05 — Llámanos ────────────────────────────── */
 
 .contact-section {
-  background: linear-gradient(135deg, var(--pink) 0%, #E8B8B8 40%, var(--cream) 100%);
+  background: var(--brown);
   padding: var(--section-v) var(--gutter);
 }
 
-/* En fondo rosa el botón primario (también rosa) desaparece — se invierte a marrón */
-.contact-section .btn-primary {
-  background: var(--brown);
-  color: var(--cream);
-  box-shadow: 0 4px 18px rgba(44,26,26,0.25);
-}
-.contact-section .btn-primary:hover {
-  background: var(--brown-mid);
-  box-shadow: 0 8px 28px rgba(44,26,26,0.35);
-}
-
 .contact-inner {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 3rem;
-  max-width: 960px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 900px;
   margin: 0 auto;
 }
 
@@ -1121,24 +1111,23 @@ h1, h2, h3, h4 {
   font-family: var(--font-mono);
   font-size: 0.75rem;
   letter-spacing: 0.16em;
-  color: var(--pink-dark);
-  margin-bottom: 1rem;
+  color: var(--pink);
+  margin-bottom: 1.25rem;
 }
 
 .contact-title {
   font-family: var(--font-display);
-  font-size: clamp(2.8rem, 8vw, 6rem);
+  font-size: clamp(3rem, 9vw, 6.5rem);
   font-style: italic;
   font-weight: 700;
-  color: var(--brown);
+  color: var(--cream);
   line-height: 1;
   margin-bottom: 1.25rem;
 }
 
 .contact-sub {
   font-size: 1.05rem;
-  color: var(--brown-mid);
-  max-width: 440px;
+  color: rgba(250,246,240,0.6);
   line-height: 1.65;
   margin-bottom: 2.5rem;
 }
@@ -1146,70 +1135,82 @@ h1, h2, h3, h4 {
 .contact-phone-link {
   display: block;
   font-family: var(--font-display);
-  font-size: clamp(1.8rem, 5vw, 3.2rem);
+  font-size: clamp(2.2rem, 7vw, 4.2rem);
   font-weight: 700;
-  color: var(--brown);
-  margin-bottom: 1.5rem;
+  color: var(--cream);
+  margin-bottom: 1.75rem;
   transition: color 0.2s;
-  line-height: 1.15;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
 }
 
-.contact-phone-link:hover { color: var(--pink-dark); }
+.contact-phone-link:hover { color: var(--pink); }
 
 .contact-actions {
   display: flex;
   gap: 1rem;
   flex-wrap: wrap;
   align-items: center;
+  justify-content: center;
+  margin-bottom: 3.5rem;
 }
 
-/* Panel lateral */
-.contact-panel {
-  background: rgba(250,246,240,0.7);
-  border: 1px solid rgba(44,26,26,0.08);
-  border-radius: 3px;
-  padding: 2rem;
+/* Franja inferior: dirección · horario · cita */
+.contact-strip {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  border-top: 1px solid rgba(250,246,240,0.1);
+  padding-top: 2rem;
+}
+
+.contact-strip-item {
+  flex: 1;
   display: flex;
   flex-direction: column;
-  gap: 1.5rem;
+  align-items: center;
+  text-align: center;
+  gap: 0.5rem;
+  padding: 0 1.5rem;
 }
 
-.contact-detail-label {
+.contact-strip-item:first-child { padding-left: 0; }
+.contact-strip-item:last-child  { padding-right: 0; }
+
+.contact-strip-sep {
+  width: 1px;
+  background: rgba(250,246,240,0.1);
+  align-self: stretch;
+}
+
+.contact-strip-label {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.68rem;
   letter-spacing: 0.15em;
-  color: var(--terracotta);
-  margin-bottom: 0.4rem;
+  color: var(--pink);
+  text-transform: uppercase;
+  display: block;
 }
 
-.contact-detail-value {
+.contact-strip-value {
   font-size: 1rem;
-  color: var(--brown);
-  line-height: 1.5;
-}
-
-.contact-note {
-  font-family: var(--font-display);
-  font-style: italic;
-  font-size: 1rem;
-  color: var(--brown-light);
-  border-top: 1px solid var(--cream-dark);
-  padding-top: 1rem;
-  margin-top: 0.5rem;
+  color: rgba(250,246,240,0.88);
+  line-height: 1.55;
+  white-space: nowrap;
 }
 
 /* ── 15. Footer ───────────────────────────────────────────── */
 
 .footer {
-  background: var(--brown);
-  color: var(--cream);
+  background: var(--cream-dark);
+  color: var(--brown);
   overflow: hidden;
 }
 
 .footer-marquee {
-  padding: 1.5rem 0;
+  padding: 1.75rem 0;
   overflow: hidden;
-  border-bottom: 1px solid rgba(250,246,240,0.08);
+  background: var(--cream-dark);
   user-select: none;
 }
 
@@ -1221,68 +1222,107 @@ h1, h2, h3, h4 {
 
 .footer-marquee-track span {
   font-family: var(--font-display);
-  font-size: clamp(1.4rem, 3.5vw, 2.5rem);
+  font-size: clamp(1.6rem, 3.8vw, 2.8rem);
   font-weight: 700;
-  color: rgba(250,246,240,0.12);
+  color: rgba(44,26,26,0.18);
   padding: 0 2rem;
   white-space: nowrap;
 }
 
 .footer-marquee-track span.sep {
-  color: var(--pink);
-  opacity: 0.25;
+  color: var(--terracotta);
+  opacity: 0.55;
   padding: 0 0.5rem;
 }
 
 .footer-body {
-  padding: clamp(2.5rem, 6vh, 4rem) var(--gutter);
+  padding: 0 var(--gutter) clamp(3rem, 7vh, 5rem);
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 3rem;
+  background: var(--cream-dark);
 }
 
 .footer-col-title {
   font-family: var(--font-mono);
   font-size: 0.72rem;
   letter-spacing: 0.18em;
-  color: var(--pink);
+  color: var(--terracotta);
   text-transform: uppercase;
-  margin-bottom: 1.25rem;
+  margin-bottom: 1.5rem;
+  padding-top: 1rem;
+  border-top: 2px solid var(--terracotta);
+  display: block;
 }
 
 .footer-p {
   font-size: 1rem;
   line-height: 1.75;
-  color: rgba(250,246,240,0.6);
+  color: var(--brown-mid);
 }
 
-.footer-map {
-  border-radius: 10px;
-  overflow: hidden;
-}
-
-.footer-map iframe {
-  width: 100%;
-  height: 220px;
-  border: 0;
+/* Teléfono en footer — prominente */
+.footer-phone-link {
   display: block;
-  opacity: 0.85;
-  filter: grayscale(20%);
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--brown);
+  margin-bottom: 0.5rem;
+  transition: color 0.2s;
+  line-height: 1.2;
 }
+
+.footer-phone-link:hover { color: var(--pink-dark); }
 
 .footer-contact-link {
   display: block;
   font-size: 1rem;
-  color: rgba(250,246,240,0.6);
+  color: var(--brown-light);
   margin-bottom: 0.5rem;
   transition: color 0.2s;
 }
 
-.footer-contact-link:hover { color: var(--pink); }
+.footer-contact-link:hover { color: var(--pink-dark); }
+
+.footer-note-small {
+  font-size: 0.9rem;
+  color: var(--brown-light);
+}
+
+.footer-from-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  color: var(--brown-light);
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+/* Mapa centrado bajo las columnas */
+.footer-map-wrap {
+  padding: 0 var(--gutter) clamp(3rem, 6vh, 4.5rem);
+  background: var(--cream-dark);
+}
+
+.footer-map {
+  max-width: 900px;
+  margin: 0 auto;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 6px 40px rgba(44,26,26,0.18);
+}
+
+.footer-map iframe {
+  width: 100%;
+  height: 320px;
+  border: 0;
+  display: block;
+}
 
 .footer-bottom {
-  padding: 1.25rem var(--gutter);
-  border-top: 1px solid rgba(250,246,240,0.08);
+  padding: 1.5rem var(--gutter);
+  background: var(--brown);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1294,19 +1334,20 @@ h1, h2, h3, h4 {
   font-family: var(--font-mono);
   font-size: 0.68rem;
   letter-spacing: 0.12em;
-  color: rgba(250,246,240,0.3);
+  color: rgba(250,246,240,0.45);
 }
 
-.footer-legal a { color: rgba(250,246,240,0.4); transition: color 0.2s; }
+.footer-legal a { color: rgba(250,246,240,0.45); transition: color 0.2s; }
 .footer-legal a:hover { color: var(--pink); }
 
 .footer-credit {
   font-family: var(--font-mono);
   font-size: 0.68rem;
   letter-spacing: 0.12em;
-  color: rgba(250,246,240,0.3);
+  color: rgba(250,246,240,0.45);
 }
-.footer-credit a { color: rgba(250,246,240,0.4); transition: color 0.2s; }
+
+.footer-credit a { color: rgba(250,246,240,0.45); transition: color 0.2s; }
 .footer-credit a:hover { color: var(--pink); }
 
 
@@ -1333,11 +1374,6 @@ h1, h2, h3, h4 {
     align-items: start;
   }
 
-  .contact-inner {
-    grid-template-columns: 1.4fr 1fr;
-    align-items: start;
-  }
-
   .nav-links { display: flex; }
   .nav-burger { display: none; }
 }
@@ -1354,6 +1390,20 @@ h1, h2, h3, h4 {
   .nav-burger { display: flex; }
 
   .side-mark { display: none; }
+
+  .contact-strip {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  .contact-strip-sep {
+    width: 100%;
+    height: 1px;
+    align-self: auto;
+  }
+  .contact-strip-item {
+    padding: 0;
+    text-align: center;
+  }
 
   .footer-body {
     grid-template-columns: 1fr;

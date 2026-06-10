@@ -1,4 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="6" fill="#2C1A1A"/>
-  <text x="16" y="23" font-family="Georgia,'Times New Roman',serif" font-size="22" font-weight="700" fill="#D4A5A5" text-anchor="middle">I</text>
+  <defs>
+    <style>@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,700&amp;display=swap');</style>
+  </defs>
+  <rect width="32" height="32" rx="8" fill="#2C1A1A"/>
+  <text
+    x="16" y="26"
+    font-family="'Playfair Display', Georgia, 'Times New Roman', serif"
+    font-size="28"
+    font-style="italic"
+    font-weight="700"
+    fill="#FAF6F0"
+    text-anchor="middle">I</text>
 </svg>
