@@ -11,22 +11,31 @@
   <meta property="og:description" content="27 años cuidando de tu pelo. Peluquería de señora clásica en El Saucejo, Sevilla.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
-  <!-- Actualiza estas dos líneas con tu dominio real -->
+  <!-- Actualiza estas cuatro líneas con tu dominio real -->
   <meta property="og:url" content="https://peluqueria-isa-beta.vercel.app/">
   <meta property="og:image" content="https://peluqueria-isa-beta.vercel.app/assets/img/hero.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Peluquería Isa · El Saucejo, Sevilla">
+  <meta name="twitter:description" content="27 años cuidando de tu pelo. Peluquería de señora clásica en El Saucejo, Sevilla.">
+  <meta name="twitter:image" content="https://peluqueria-isa-beta.vercel.app/assets/img/hero.jpg">
 
   <title>Peluquería Isa · 27 años cuidando de tu pelo · El Saucejo, Sevilla</title>
 
   <!-- Fuentes Google Fonts (preconnect primero) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400;1,700&family=Lato:wght@300;400;700&family=Space+Mono:wght@400&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400;1,700&family=Lato:wght@400;700&family=Space+Mono:wght@400&display=swap">
 
   <!-- Canonical — actualiza con tu dominio real cuando lo tengas -->
   <link rel="canonical" href="https://peluqueria-isa-beta.vercel.app/">
 
-  <!-- Favicon -->
+  <!-- Favicon + iOS homescreen -->
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/favicon.svg">
 
   <!-- Preload LCP: hero carga antes que nada -->
   <link rel="preload" as="image" href="assets/img/hero.jpg" fetchpriority="high">
@@ -106,7 +115,7 @@
 </nav>
 
 <!-- Overlay de navegación móvil -->
-<div id="nav-overlay" class="nav-overlay" aria-label="Menú de navegación">
+<div id="nav-overlay" class="nav-overlay" role="dialog" aria-modal="true" aria-label="Menú de navegación">
   <ul style="display:flex;flex-direction:column;align-items:center;gap:2rem;list-style:none">
     <li><a href="#salon"       class="nav-link">El Salón</a></li>
     <li><a href="#servicios"   class="nav-link">Servicios</a></li>
@@ -224,9 +233,9 @@
         Un sitio donde te <em>conocen</em><br>por tu nombre.
       </h2>
 
-      <blockquote class="salon-quote reveal">
+      <p class="salon-quote reveal">
         "Pequeño por fuera,<br>grande por dentro."
-      </blockquote>
+      </p>
 
       <p class="salon-p reveal">
         Peluquería Isa lleva 27 años en el corazón de El Saucejo. Desde 1998,
@@ -433,15 +442,15 @@
     </div><!-- .services-viewport -->
 
     <!-- Puntos de navegación (visibles en móvil) -->
-    <div class="services-nav-dots" aria-hidden="true">
-      <span class="services-dot is-active"></span>
-      <span class="services-dot"></span>
-      <span class="services-dot"></span>
-      <span class="services-dot"></span>
-      <span class="services-dot"></span>
-      <span class="services-dot"></span>
-      <span class="services-dot"></span>
-      <span class="services-dot"></span>
+    <div class="services-nav-dots" role="group" aria-label="Navegar entre servicios">
+      <button class="services-dot is-active" aria-current="true"  aria-label="Ir a Corte"></button>
+      <button class="services-dot"           aria-current="false" aria-label="Ir a Tinte"></button>
+      <button class="services-dot"           aria-current="false" aria-label="Ir a Mechas"></button>
+      <button class="services-dot"           aria-current="false" aria-label="Ir a Permanente"></button>
+      <button class="services-dot"           aria-current="false" aria-label="Ir a Alisado"></button>
+      <button class="services-dot"           aria-current="false" aria-label="Ir a Tratamientos"></button>
+      <button class="services-dot"           aria-current="false" aria-label="Ir a Peinado"></button>
+      <button class="services-dot"           aria-current="false" aria-label="Ir a Recogido"></button>
     </div>
 
   </div><!-- .services-inner -->
@@ -528,9 +537,9 @@
      ===================================================== -->
 <section id="galeria" class="gallery-section" aria-labelledby="galeria-heading">
   <div class="gallery-heading-wrap">
-    <span class="section-num reveal" style="margin-bottom:0.5rem" aria-hidden="true">04</span>
-    <h2 id="galeria-heading" class="reveal" style="font-size:clamp(1.5rem,4vw,2.5rem);margin-bottom:0">
-      El día a día<br><em style="color:var(--pink-dark)">del salón.</em>
+    <span class="section-num reveal" aria-hidden="true">04</span>
+    <h2 id="galeria-heading" class="gallery-heading reveal">
+      El día a día<br><em>del salón.</em>
     </h2>
   </div>
 
@@ -705,8 +714,11 @@
       <iframe
         src="https://maps.google.com/maps?q=Calle+Feria+10,+El+Saucejo,+41660,+Sevilla&output=embed&hl=es&z=16"
         title="Mapa de Peluquería Isa en Calle Feria 10, El Saucejo"
+        width="900"
+        height="320"
         loading="lazy"
-        allowfullscreen></iframe>
+        allowfullscreen
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
     </div>
   </div>
 
@@ -719,8 +731,7 @@
     <p class="footer-credit">
       Diseño web por
       <a href="https://juanma-dev-portfolio.vercel.app"
-         target="_blank" rel="noopener"
-         data-cursor="ver">
+         target="_blank" rel="noopener">
         Juanma Fernández
       </a>
     </p>
